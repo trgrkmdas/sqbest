@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sequential-thinking": {
+      "command": "node",
+      "args": [
+        "/Users/gorkemates/Documents/Projeler/servers-main/src/sequentialthinking/dist/index.js"
+      ],
+      "env": {
+        "DISABLE_THOUGHT_LOGGING": "false"
+      }
+    }
+  }
+}
+

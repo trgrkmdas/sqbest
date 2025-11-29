@@ -1,0 +1,15 @@
+{
+  "thought": "güneş sarımıdır düşüneyim",
+  "nextThoughtNeeded": false,
+  "thoughtNumber": 1,
+  "totalThoughts": 1,
+  "assumptions": [
+    "düşüncelerim doğru olabilir"
+  ],
+  "potentialProblems": [
+    "potansiyel sorunlarım var"
+  ],
+  "verificationSteps": [
+    "düşüncelerimi doğrulamak için adımlarım var"
+  ]
+}

@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+
+* Vereceğin en basit cevapta bile sequential-thinking tool kullan.
+
+- sequential-thinking tool kullanırken şu parametreleri HER ZAMAN kullan:
+  - thought, nextThoughtNeeded, thoughtNumber, totalThoughts((zorunlu)
+  - assumptions, potentialProblems, verificationSteps, connections (strongly encouraged)
+
